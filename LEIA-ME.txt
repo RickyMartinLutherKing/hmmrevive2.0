@@ -1,0 +1,235 @@
+HMM REVIVE 2.0 — GUIA COMPLETO (PORTUGUÊS - BRASIL)
+========================================================================
+Jogue Heavy Metal Machines novamente em servidores privados locais (LAN/VPN)
+ou na nuvem, agora com suporte completo a Mods Independentes 2.0, FastDL,
+áudio exclusivo por skin, VFX isolado por skin, personalização de times e
+muito mais! Grátis, privado e não oficial.
+
+(English version: see README.txt)
+(Quer criar seus próprios mods usando IA? Abra a pasta: Create_Mods_With_AI\)
+
+
+========================================================================
+1. O QUE É O HMM REVIVE 2.0 E O QUE VOCÊ PRECISA
+========================================================================
+Este kit NÃO contém arquivos protegidos do jogo; ele cria uma cópia
+modificada e segura em .\instance a partir do SEU próprio Heavy Metal
+Machines, mantendo a pasta original da Steam 100% intacta.
+
+Requisitos básicos:
+  1. Heavy Metal Machines instalado pela Steam (ou uma cópia local da
+     pasta do jogo no PC). A Steam não precisa ficar aberta para jogar.
+  2. Para jogar online em salas hospedadas no PC de um amigo (LAN/VPN):
+     - Radmin VPN (https://www.radmin-vpn.com — recomendado, mais simples)
+     - Tailscale (https://tailscale.com/download)
+     - ZeroTier (https://www.zerotier.com)
+     (Na mesma rede doméstica ou em Salas na Nuvem não precisa de VPN.)
+
+
+========================================================================
+2. INSTALAÇÃO PASSO A PASSO
+========================================================================
+  1. Descompacte a pasta do HMM Revive 2.0 em um caminho SEM acentos e
+     SEM caracteres especiais — por exemplo:
+         C:\HMM-Revive
+     IMPORTANTE: Se o nome do seu usuário do Windows tiver acento
+     (ex.: João), NÃO coloque o kit dentro de Downloads/Desktop, pois o
+     Unity pode fechar o jogo ao abrir. Prefira a raiz do disco (C:\).
+     De preferência coloque no mesmo disco onde o jogo está instalado.
+
+  2. Clique duas vezes em HMM-Revive.exe.
+     - Na primeira execução, o launcher localiza automaticamente o jogo
+       na Steam e cria a cópia isolada em .\instance (sem tocar nos
+       arquivos originais da Steam).
+     - Se o jogo estiver em outra pasta, clique em "Escolher pasta do
+       jogo" e selecione o HMM.exe.
+
+  3. A interface web do HMM Revive 2.0 abrirá automaticamente no seu
+     navegador (http://127.0.0.1:9690).
+     - Deixe a janela preta de console do HMM-Revive.exe aberta enquanto
+       joga; feche-a apenas quando quiser encerrar o launcher.
+
+
+========================================================================
+3. FUNCIONALIDADES DO HMM REVIVE 2.0
+========================================================================
+
+[A] JOGAR (Play)
+  - Lista automática de salas abertas na sua rede local / VPN / Nuvem.
+  - Entrar por endereço IP (ex.: 26.x.y.z no Radmin) ou código de sala
+    na nuvem (ex.: a1b2c3) com suporte a senha.
+  - Conexão Direta (Direct Connect) para servidores/relays legados.
+
+[B] HOSPEDAR (Host — Local ou Nuvem)
+  - Hospedagem Local no seu PC:
+      * Botão "Configurar Firewall" (1 clique, pede administrador uma
+        vez) para liberar automaticamente:
+          - Porta do jogo: UDP 9696
+          - Porta da sala: TCP 9697 e UDP 9697
+      * Compatível com Radmin VPN, Tailscale e ZeroTier.
+  - Hospedagem na Nuvem (sem VPN e sem precisar manter PC ligado):
+      * Requer chave de convite do administrador da nuvem (salva uma vez).
+      * Escolha de região (Brasil, EUA ou Europa), visibilidade (Pública
+        ou Somente com código) e senha opcional.
+      * O servidor desliga automaticamente após todos saírem ou 3 horas.
+
+[C] NA SALA (Lobby) E CONFIGURAÇÕES DA PARTIDA
+  - Seleção de Time (Azul / Vermelho), Carro e Skin (com imagem de
+    preview das skins oficiais e customizadas).
+  - Presets de partida: salve, carregue, delete, copie e cole conjuntos
+    completos de regras para reutilizar rapidamente.
+  - Arena selecionável, Pontos para vencer, Cooldown das habilidades e
+    Velocidade da Bola (0.5x a 3.0x, inclusive alterável durante o jogo).
+  - Balanceamento customizado de status dos carros (aceleração, HP,
+    dano, carga, regeneração de EP).
+  - Personalização de Times (NOVO no 2.0):
+      * Defina Nome do Time, Tag (até 5 caracteres) e Logo/Escudo
+        personalizado para o Time Azul e Time Vermelho!
+  - Bots configuráveis por time (quantidade, dificuldade e carros).
+  - Modo Torneio:
+      * Draft competitivo (pick & ban estilo MOBA em tela cheia com
+        sugestões de ban, troca de posição e troca de carro).
+      * 2 vagas de Espectador ("Assistir") com câmera livre de espectador,
+        podendo entrar inclusive com a partida já em andamento.
+  - Chat integrado na sala + sistema de Pronto (Ready) com abertura
+    automática do jogo e retorno automático à sala para revanche.
+
+[D] COMANDOS NO CHAT DENTRO DA PARTIDA
+  - /cars                -> Lista todos os carros disponíveis.
+  - /car <nome>          -> Troca seu carro (aplicado ao morrer ou entre rounds).
+  - /skins               -> Lista as skins disponíveis para o seu carro atual.
+  - /skin <número/nome>  -> Troca a skin na partida (ao morrer ou entre rounds).
+  - /ballspeed           -> Mostra a velocidade atual da bola.
+  - /ballspeed <valor>   -> (Host) Muda a velocidade da bola (ex.: /ballspeed 1.5).
+
+[E] CONFIGURAÇÕES (Settings)
+  - Nome do jogador, carro/skin padrão, Emotes, Efeitos (decolagem,
+    respawn, kill, gol) e Sprays com pré-visualização.
+  - Resolução de vídeo, Tela Cheia e Idioma (Português Brasil / English).
+  - Suporte a múltiplas cópias do jogo (incluindo a versão experimental
+    de setembro de 2017 em Configurações > Cópias do jogo).
+
+[F] SISTEMA DE MODS 2.0 E FASTDL (GRANDE NOVIDADE DO 2.0!)
+  - Skins 100% Independentes (Standalone):
+      * Novas skins aparecem como opções extras na lista do carro SEM
+        substituir nem quebrar nenhuma skin original do jogo!
+      * Suporte a foto de preview customizada no launcher (320x206).
+  - Áudio Exclusivo por Skin (sem alterar bancos .bank globais!):
+      * engine_sfx\: motor customizado dinâmico via FMOD Core (com
+        partida, marcha lenta, trocas de marcha e limitador) que toca
+        APENAS para carros usando aquela skin.
+      * gadget_sfx\: efeitos sonoros exclusivos por habilidade/arma
+        (g0.wav = Arma 1, g1.wav = Arma 2, g2.wav = Arma 3, boost.wav = Nitro)
+        com atenuação espacial para aliados e inimigos.
+  - Efeitos Visuais (VFX) Isolados por Skin:
+      * Clonagem em tempo de execução via SkinHubMasterVFX — cada skin
+        customizada pode ter seus próprios projéteis, malhas ou cores de
+        habilidade sem jamais contaminar as habilidades originais azuis
+        (aliados) dos carros padrão.
+  - FastDL Automático na Sala (Sincronização de Mods):
+      * Quando o host (ou jogadores) possui mods ativos e você entra na
+        sala, o launcher detecta automaticamente o que falta, mostra o
+        banner de sincronização na sala e baixa/compartilha os arquivos
+        com verificação SHA-256 em 1 clique!
+  - Backup e Restauração em 1 clique:
+      * Os originais ficam salvos em backup_skins_originais\ e
+        backup_sounds_originais\. Clique em "Restaurar Originais" na aba
+        Mods a qualquer momento para voltar tudo ao estado limpo.
+
+
+========================================================================
+4. COMO INSTALAR UM MOD NO HMM REVIVE 2.0
+========================================================================
+Existem 4 maneiras simples de instalar mods (skins, sons ou pacotes):
+
+MÉTODO 1 — Importar pacote .ZIP pelo Launcher (RECOMENDADO)
+  1. Abra o HMM-Revive.exe e clique na aba "Mods".
+  2. Clique no botão "Importar Pacote (.zip)".
+  3. Selecione o arquivo .zip do mod baixado.
+  4. O launcher extrai automaticamente para custom_mods\<NomeDoMod>\,
+     ativa o mod e aplica tudo no jogo sozinho!
+
+MÉTODO 2 — Instalação Manual por Pasta ou ZIP
+  1. Copie a pasta completa do mod (contendo mod.json, skins\, etc.) ou
+     o arquivo .zip diretamente para dentro da pasta:
+         custom_mods\
+  2. No launcher, vá na aba "Mods", clique em "Atualizar" (Refresh) e
+     depois clique em "Aplicar Mods".
+  3. Se quiser desligar temporariamente um mod sem apagá-lo, basta
+     desmarcar a chave (toggle) no card dele.
+
+MÉTODO 3 — FastDL Automático ao Entrar na Sala de um Amigo
+  1. Entre normalmente na sala do host que está usando mods.
+  2. Um banner de sincronização aparecerá no topo da sala informando
+     quantos mods/MB faltam no seu PC.
+  3. Clique em baixar/sincronizar — o launcher transfere tudo com
+     checagem SHA-256, ativa os mods e deixa você pronto para jogar com
+     todos vendo as mesmas skins e ouvindo os mesmos sons!
+  4. Você também pode compartilhar seus próprios mods com a sala pelo
+     mesmo banner.
+
+MÉTODO 4 — Arquivos Soltos (.hmm / .wav / .bank)
+  - Para testar arquivos soltos rapidamente, use os botões "Importar
+    Skin" / "Importar Som" na aba Mods, ou jogue diretamente em:
+      * custom_mods\skins\   (arquivos .hmm soltos)
+      * custom_mods\sounds\  (arquivos .bank ou .wav soltos)
+  - Depois clique em "Aplicar Mods".
+  - Observação: para mods novos completos, prefira SEMPRE o formato de
+    pasta independente em custom_mods\<NomeDoMod>\ com mod.json.
+
+
+========================================================================
+5. QUER CRIAR SEUS PRÓPRIOS MODS USANDO IA?
+========================================================================
+Incluímos uma pasta dedicada com o guia técnico completo e prompts
+prontos para copiar e colar em qualquer IA (Antigravity, Claude Code,
+Cursor, Codex, etc.):
+
+    Abra a pasta: Create_Mods_With_AI\
+      - GUIA_CRIAR_MODS_COM_IA_PT-BR.md  (Guia completo em Português)
+      - PROMPT_IA_PT-BR.txt              (Prompt pronto para copiar/colar)
+      - mod_template.json                (Modelo oficial de mod.json)
+      - GUIDE_CREATE_MODS_WITH_AI_EN.md  (English guide)
+      - PROMPT_AI_EN.txt                 (English copy-paste prompt)
+
+
+========================================================================
+6. CONFIGURANDO VPN PARA HOSPEDAR NO PC
+========================================================================
+  - Radmin VPN:
+      Rede > Criar rede (nome + senha) e passe para os amigos entrarem
+      em Rede > Entrar numa rede existente. Seu endereço na sala será o
+      IP 26.x.y.z exibido no Radmin.
+  - Tailscale:
+      Compartilhe seu PC em https://login.tailscale.com/admin/machines
+      (menu "..." > Share...) e libere as portas em ACLs (grants):
+          "grants": [
+              { "src": ["autogroup:member"], "dst": ["*"], "ip": ["*"] },
+              { "src": ["autogroup:shared"], "dst": ["*"], "ip": ["udp:9696", "tcp:9697", "udp:9697"] }
+          ]
+  - ZeroTier:
+      Os jogadores entram na sua rede e você autoriza cada membro no
+      painel do ZeroTier.
+
+  - Modo legado por scripts (.bat):
+      host.bat abre servidor via menu, play.bat entra num servidor,
+      stop.bat fecha ambos. (No launcher 2.0 tudo já está integrado.)
+
+
+========================================================================
+7. RESOLUÇÃO DE PROBLEMAS E LOGS
+========================================================================
+  - O jogo fecha ao abrir?
+      Verifique se a pasta do kit NÃO contém acentos ou espaços
+      problemáticos no caminho (ex.: mova para C:\HMM-Revive).
+  - Ninguém consegue entrar na sua sala local?
+      Clique em "Configurar Firewall" na aba Hospedar e confirme se
+      todos estão na mesma rede VPN (Radmin/Tailscale/ZeroTier).
+  - Skin ou som não apareceu no jogo?
+      Abra a aba Mods, confirme se o mod está ativado e clique em
+      "Aplicar Mods". Feche o jogo antes de aplicar alterações.
+  - Precisa enviar logs para suporte?
+      Informe a versão exibida no topo do launcher e envie:
+        * launcher-settings.log
+        * instance\hmmrevive-client-*.log  (jogadores — arquivo mais novo)
+        * instance\hmmrevive-server-9696.log e instance\server_unity_9696.log (host)
